@@ -10,25 +10,25 @@
   },
   "dependencies": {
     "@auth0/nextjs-auth0": "^4.33.0",
-    "@sentry/nextjs": "^11.10.0",
-    "lucide-react": "^1.66.0",
-    "mongoose": "^9.11.4",
-    "motion": "^14.9.0",
-    "next": "16.4.3",
+    "@sentry/nextjs": "^11.23.0",
+    "lucide-react": "^1.86.0",
+    "mongoose": "^9.13.1",
+    "motion": "^14.14.0",
+    "next": "16.4.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sass": "^1.107.1"
+    "sass": "^1.108.2"
   },
   "overrides": {
     "glob": "^14.0.2",
     "minimatch": "^11.0.1"
   },
   "devDependencies": {
-    "@next/eslint-plugin-next": "^16.4.3",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@next/eslint-plugin-next": "^16.4.6",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "typescript": "7.0.2",
-    "web-streams-polyfill": "^4.3.0"
+    "web-streams-polyfill": "^4.5.1"
   }
 }
