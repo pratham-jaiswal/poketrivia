@@ -9,23 +9,23 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@auth0/nextjs-auth0": "^4.33.0",
-    "@sentry/nextjs": "^11.23.0",
-    "lucide-react": "^1.86.0",
-    "mongoose": "^9.13.1",
-    "motion": "^14.14.0",
-    "next": "16.4.6",
+    "@auth0/nextjs-auth0": "^4.34.0",
+    "@sentry/nextjs": "^11.27.0",
+    "lucide-react": "^1.91.0",
+    "mongoose": "^9.13.4",
+    "motion": "^15.0.2",
+    "next": "16.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sass": "^1.108.2"
+    "sass": "^1.109.0"
   },
   "overrides": {
     "glob": "^14.0.2",
     "minimatch": "^11.0.1"
   },
   "devDependencies": {
-    "@next/eslint-plugin-next": "^16.4.6",
-    "@types/node": "^26.6.11",
+    "@next/eslint-plugin-next": "^16.5.1",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "typescript": "7.0.2",
