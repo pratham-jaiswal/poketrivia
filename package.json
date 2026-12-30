@@ -12,7 +12,7 @@
     "@auth0/nextjs-auth0": "^4.34.0",
     "@sentry/nextjs": "^11.27.0",
     "lucide-react": "^1.91.0",
-    "mongoose": "^9.13.4",
+    "mongoose": "^9.13.5",
     "motion": "^15.0.2",
     "next": "16.5.1",
     "react": "^19.3.1",
